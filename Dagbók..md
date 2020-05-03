@@ -1,0 +1,2 @@
+#### 03/05/2020 00:20-01:00
+Byrja á að vinna á vírunum og rafrásinni í tinkercad, ætla fyrst að hanna. Ég fékk hugmyndina af því að setja upp bitakerfi fyrir drifið, áfram er 1, afturábak er 2, vinstri er 4 og hægri er 8, því þá er hægt að reykna hvaða skipun þú ert að gera, að hafa 2 breadboard er samt mjög óþæginlegt.
