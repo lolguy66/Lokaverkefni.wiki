@@ -3,4 +3,4 @@ Byrja á að vinna á vírunum og rafrásinni í tinkercad, ætla fyrst að hann
 
 
 #### 06/05/2020 23:00-23:50
-Ætla bara ekki að gera kóðan, er ekki með nóg tíma því ég þurfti að vinna á öðrum kóða. Kláraði vírana og er að vinna á 3d hönnunn.
+Ætla bara ekki að gera kóðan, er ekki með nóg tíma því ég þurfti að vinna á öðrum kóða. Kláraði vírana og er að vinna á 3d hönnunn. Hönunin á að vera lítill bíll með stór dekk, hef bara tíma til þess að gera draft, og fyrst það á að vera breadboard bæði í fjarstýringunni og bílnum þá passar þetta bara ekki við stýlinn minn.
